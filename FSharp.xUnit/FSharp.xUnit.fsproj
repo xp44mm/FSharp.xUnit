@@ -13,8 +13,8 @@
         <Copyright>xp44mm</Copyright>
         <RepositoryUrl>https://github.com/xp44mm/FSharp.xUnit</RepositoryUrl>
         <PackageProjectUrl>https://github.com/xp44mm/FSharp.xUnit</PackageProjectUrl>
-        <Version>1.4.1</Version>
-        <PackageReleaseNotes>Upgrade packages</PackageReleaseNotes>
+        <Version>1.4.2</Version>
+        <PackageReleaseNotes>Upgrade nuget packages</PackageReleaseNotes>
         <PackageReadmeFile>README.md</PackageReadmeFile>
         <Title>FSharp.xUnit</Title>
     </PropertyGroup>
@@ -37,10 +37,10 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Update="FSharp.Core" Version="10.1.400" />
-        <PackageReference Include="FSharp.Idioms" Version="1.5.17" />
-        <PackageReference Include="xunit.v3.assert" Version="4.0.0" />
-        <PackageReference Include="xunit.v3.extensibility.core" Version="4.0.0" />
+        <PackageReference Update="FSharp.Core" Version="11.0.101" />
+        <PackageReference Include="FSharp.Idioms" Version="1.6.0" />
+        <PackageReference Include="xunit.v3.assert" Version="4.0.3" />
+        <PackageReference Include="xunit.v3.extensibility.core" Version="4.0.3" />
     </ItemGroup>
 
 
